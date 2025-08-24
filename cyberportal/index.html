@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0b10" />
+  <title>CyberPortal — Next‑Gen Gaming Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="brand" aria-label="CyberPortal Home">
+        <span class="brand-glow"></span>
+        <span class="brand-text">CyberPortal</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#featured" class="nav-link">Featured</a>
+        <a href="#news" class="nav-link">News</a>
+        <a href="#esports" class="nav-link">Esports</a>
+        <a href="#community" class="nav-link">Community</a>
+        <a href="#store" class="nav-link">Store</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="sound-toggle" aria-pressed="false" aria-label="Toggle sound effects">
+          <span class="icon">🔊</span>
+        </button>
+        <button class="icon-btn" id="theme-toggle" aria-pressed="false" aria-label="Toggle light/dark mode">
+          <span class="icon">🌙</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="mobile-menu" hidden>
+      <a href="#featured" class="mobile-link">Featured</a>
+      <a href="#news" class="mobile-link">News</a>
+      <a href="#esports" class="mobile-link">Esports</a>
+      <a href="#community" class="mobile-link">Community</a>
+      <a href="#store" class="mobile-link">Store</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="hero" class="section hero" aria-label="Hero">
+      <div class="hero-canvas-wrap">
+        <canvas id="hero-canvas" aria-hidden="true"></canvas>
+        <div class="particle-overlay" aria-hidden="true"></div>
+        <div class="hero-content">
+          <h1 class="hero-title">Enter the Portal</h1>
+          <p class="hero-sub">Futuristic. Immersive. Next‑Gen Gaming.</p>
+          <div class="hero-actions">
+            <a href="#featured" class="btn btn-primary glow">Explore Games</a>
+            <a href="#esports" class="btn btn-ghost glow">Join Esports</a>
+          </div>
+        </div>
+      </div>
+      <div class="parallax parallax-1" aria-hidden="true"></div>
+      <div class="parallax parallax-2" aria-hidden="true"></div>
+    </section>
+
+    <section id="featured" class="section section-panel" aria-label="Featured Games">
+      <div class="section-head">
+        <h2>Featured Games</h2>
+        <p>Curated next‑gen titles. Hover to preview.</p>
+      </div>
+      <div class="grid games-grid">
+        <article class="card game-card" tabindex="0">
+          <div class="media">
+            <video muted preload="none" playsinline src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"></video>
+          </div>
+          <div class="card-body">
+            <h3>Neon Drift</h3>
+            <p>Hyperlight racing through cyber streets.</p>
+            <div class="tags"><span>Racing</span><span>Online</span></div>
+          </div>
+        </article>
+        <article class="card game-card" tabindex="0">
+          <div class="media">
+            <video muted preload="none" playsinline src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm"></video>
+          </div>
+          <div class="card-body">
+            <h3>Phantom Protocol</h3>
+            <p>Stealth ops in a neon megacity.</p>
+            <div class="tags"><span>Stealth</span><span>Co‑op</span></div>
+          </div>
+        </article>
+        <article class="card game-card" tabindex="0">
+          <div class="media">
+            <video muted preload="none" playsinline src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"></video>
+          </div>
+          <div class="card-body">
+            <h3>Starforge Zero</h3>
+            <p>Forge empires beyond the void.</p>
+            <div class="tags"><span>Strategy</span><span>4X</span></div>
+          </div>
+        </article>
+        <article class="card game-card" tabindex="0">
+          <div class="media">
+            <video muted preload="none" playsinline src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm"></video>
+          </div>
+          <div class="card-body">
+            <h3>Quantum Arena</h3>
+            <p>Arena FPS with time‑shift combat.</p>
+            <div class="tags"><span>FPS</span><span>Esports</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="news" class="section section-panel" aria-label="Gaming News & Updates">
+      <div class="section-head">
+        <h2>News & Updates</h2>
+        <p>Latest drops from the grid.</p>
+      </div>
+      <div class="news-scroller">
+        <article class="news-item">
+          <h3>Patch 1.2 — Neon Drift Balance Pass</h3>
+          <p>Boost pads re‑tuned and new city district unlocked. Performance improvements across the board.</p>
+          <time datetime="2025-08-18">Aug 18, 2025</time>
+        </article>
+        <article class="news-item">
+          <h3>Esports Season Launch</h3>
+          <p>Qualifier dates announced for Quantum Arena Championship. Earn exclusive cyber cosmetics.</p>
+          <time datetime="2025-09-01">Sep 1, 2025</time>
+        </article>
+        <article class="news-item">
+          <h3>Community Mod Toolkit</h3>
+          <p>Open tools for Starforge Zero modding with Steam Workshop integration.</p>
+          <time datetime="2025-07-22">Jul 22, 2025</time>
+        </article>
+        <article class="news-item">
+          <h3>Store Drop — Limited Merch</h3>
+          <p>Glow‑in‑the‑dark hoodies and enamel pin sets now live.</p>
+          <time datetime="2025-06-15">Jun 15, 2025</time>
+        </article>
+      </div>
+    </section>
+
+    <section id="esports" class="section section-panel" aria-label="Esports Tournaments & Events">
+      <div class="section-head">
+        <h2>Esports & Events</h2>
+        <p>Compete and conquer. Sign up before the timer hits zero.</p>
+      </div>
+      <div class="grid event-grid">
+        <article class="card event-card">
+          <div class="card-body">
+            <h3>Quantum Arena — Championship</h3>
+            <p class="muted">Finals</p>
+            <div class="countdown" data-date="2025-12-20T18:00:00Z" aria-live="polite"></div>
+            <button class="btn btn-primary glow">Sign Up</button>
+          </div>
+        </article>
+        <article class="card event-card">
+          <div class="card-body">
+            <h3>Neon Drift — Time Trial Cup</h3>
+            <p class="muted">Qualifiers</p>
+            <div class="countdown" data-date="2025-10-15T16:00:00Z" aria-live="polite"></div>
+            <button class="btn btn-primary glow">Register</button>
+          </div>
+        </article>
+        <article class="card event-card">
+          <div class="card-body">
+            <h3>Starforge Zero — Galactic Clash</h3>
+            <p class="muted">Regional</p>
+            <div class="countdown" data-date="2026-01-05T20:00:00Z" aria-live="polite"></div>
+            <button class="btn btn-primary glow">Join</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="community" class="section section-panel" aria-label="Community Forum & Chat">
+      <div class="section-head">
+        <h2>Community</h2>
+        <p>Chat with the crew. Earn badges. Stay connected.</p>
+      </div>
+      <div class="community-wrap">
+        <div class="forum-list glass">
+          <div class="forum-item">
+            <div class="avatar" data-initials="ND"></div>
+            <div class="forum-content">
+              <h4>Neon Drift — Track Builds</h4>
+              <p>Share your fastest city routes and hidden shortcuts.</p>
+              <div class="badges"><span class="badge">Pro</span><span class="badge">Creator</span></div>
+            </div>
+          </div>
+          <div class="forum-item">
+            <div class="avatar" data-initials="QA"></div>
+            <div class="forum-content">
+              <h4>Quantum Arena — Loadouts</h4>
+              <p>Meta talk and time‑shift strategies for tournament play.</p>
+              <div class="badges"><span class="badge">Analyst</span></div>
+            </div>
+          </div>
+          <div class="forum-item">
+            <div class="avatar" data-initials="SZ"></div>
+            <div class="forum-content">
+              <h4>Starforge Zero — Factions</h4>
+              <p>Diplomacy, trade routes, and late‑game tech trees.</p>
+              <div class="badges"><span class="badge">Lore</span><span class="badge">Veteran</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="chat glass" role="region" aria-label="Live Chat">
+          <div class="chat-header">
+            <h3>Portal Chat</h3>
+            <div class="status"><span class="dot"></span> Online</div>
+          </div>
+          <div class="chat-log" id="chat-log" aria-live="polite"></div>
+          <form class="chat-input" id="chat-form" autocomplete="off">
+            <input id="chat-name" type="text" placeholder="Your name" aria-label="Your name" maxlength="16" />
+            <input id="chat-text" type="text" placeholder="Type a message…" aria-label="Chat message" maxlength="140" />
+            <button class="btn btn-primary glow" type="submit" aria-label="Send message">Send</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="store" class="section section-panel" aria-label="Store">
+      <div class="section-head">
+        <h2>Store</h2>
+        <p>Gear up with limited drops and digital content.</p>
+      </div>
+      <div class="grid store-grid">
+        <article class="card product-card">
+          <div class="product-media neon-1"></div>
+          <div class="card-body">
+            <h3>Glow Hoodie</h3>
+            <p>Reactive ink. Ultra‑soft. Limited.</p>
+            <div class="price">$69</div>
+            <button class="btn btn-primary glow">Add to Cart</button>
+          </div>
+        </article>
+        <article class="card product-card">
+          <div class="product-media neon-2"></div>
+          <div class="card-body">
+            <h3>Cyber Pins Set</h3>
+            <p>Holographic enamel. Set of 6.</p>
+            <div class="price">$24</div>
+            <button class="btn btn-primary glow">Add to Cart</button>
+          </div>
+        </article>
+        <article class="card product-card">
+          <div class="product-media neon-3"></div>
+          <div class="card-body">
+            <h3>OST — Quantum Beats</h3>
+            <p>Digital download. Lossless.</p>
+            <div class="price">$12</div>
+            <button class="btn btn-primary glow">Buy</button>
+          </div>
+        </article>
+        <article class="card product-card">
+          <div class="product-media neon-4"></div>
+          <div class="card-body">
+            <h3>Portal Pass</h3>
+            <p>Seasonal unlocks and bonuses.</p>
+            <div class="price">$9</div>
+            <button class="btn btn-primary glow">Get Pass</button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="logo">CyberPortal</div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#hero">Top</a>
+        <a href="#community">Community</a>
+        <a href="#store">Store</a>
+      </nav>
+      <div class="copy">© <span id="year"></span> CyberPortal</div>
+    </div>
+  </footer>
+
+  <script type="module" src="https://unpkg.com/three@0.160.0/build/three.module.js"></script>
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
